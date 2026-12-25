@@ -5,6 +5,8 @@
 [![Get Pro ($19 Instant Download)](https://img.shields.io/badge/Get_AgentShield_Pro-$19_USD-ffc439?style=for-the-badge&logo=paypal&logoColor=black)](https://www.paypal.com/ncp/payment/3VFPRHH77ENL6)
 [![Live Storefront](https://img.shields.io/badge/Website-lv9s.github.io%2Fagentshield-2563eb?style=for-the-badge)](https://lv9s.github.io/agentshield/)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lv9s-agentshield-9bd50f8f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lv9s-agentshield-9bd50f8f)
+
 Zero-dependency **Prompt-Injection Firewall & Outbound Credential Redactor** built in pure Python 3.10+ stdlib. Run it directly as a **CLI scanner** in CI/hooks or attach it as a **Model Context Protocol (MCP) `stdio` server** inside Claude Desktop, Claude Code, Cursor, or Windsurf.
 
 ---
