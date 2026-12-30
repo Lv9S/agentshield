@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Character-Consistent Animated Video Sample (1080p 30fps)</title>
+  <style>
+    :root { --bg: #090d16; --panel: #131b2e; --border: #24324d; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; }
+    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); padding: 28px 20px; max-width: 1080px; margin-inline: auto; }
+    h1 { margin: 0 0 6px 0; font-size: 24px; }
+    .sub { color: var(--muted); font-size: 14px; margin-bottom: 20px; }
+    .player-card { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 16px; margin-bottom: 24px; }
+    video { width: 100%; border-radius: 10px; background: #000; display: block; }
+    .meta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; font-size: 12px; color: var(--muted); }
+    .pill { background: rgba(56,189,248,0.14); color: var(--accent); padding: 4px 10px; border-radius: 999px; font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .frame-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    .frame-card img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+    .frame-card .cap { padding: 10px 12px; font-size: 12px; color: var(--muted); }
+    .frame-card .cap strong { color: var(--text); display: block; margin-bottom: 3px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h1>🎬 Character-Consistent AI Animated Short — Sample Reel</h1>
+  <div class="sub">Demonstrating locked character identity ("Milo" — identical facial geometry, emerald eyes, 2-button navy vest, brass compass necklace &amp; satchel) across 3 distinct lighting environments &amp; smooth 1080p camera motion.</div>
+
+  <div class="player-card">
+    <video controls autoplay muted loop playsinline preload="metadata" poster="./scene1_workshop.jpg">
+      <source src="./Milo_Consistent_Character_Sample_1080p.mp4" type="video/mp4" />
+    </video>
+    <div class="meta">
+      <span class="pill">1920×1080 HD · 30 FPS</span>
+      <span class="pill">100% Scene-to-Scene Character Lock</span>
+      <span class="pill">Batch Turnaround: 5 Videos within 24h</span>
+    </div>
+  </div>
+
+  <h3 style="margin: 0 0 12px 0; font-size: 16px;">Scene-by-Scene Character Consistency Breakdown</h3>
+  <div class="grid">
+    <div class="frame-card">
+      <img src="./scene1_workshop.jpg" alt="Scene 1" />
+      <div class="cap"><strong>Scene 1 — Warm Indoor Sunlight</strong>Exact character proportions, 2-button navy vest, brass compass &amp; leather strap preserved.</div>
+    </div>
+    <div class="frame-card">
+      <img src="./scene2_forest.jpg" alt="Scene 2" />
+      <div class="cap"><strong>Scene 2 — Twilight Bioluminescent Forest</strong>Same character rig &amp; outfit seamlessly relit under blue/gold lantern lighting.</div>
+    </div>
+    <div class="frame-card">
+      <img src="./scene3_cliff.jpg" alt="Scene 3" />
+      <div class="cap"><strong>Scene 3 — Starry Night Cliff</strong>Consistent silhouette, fur markings, compass pendant &amp; facial expression across environments.</div>
+    </div>
+  </div>
+</body>
+</html>
